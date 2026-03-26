@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dishcover Pro - What's for dinner?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../assets/icon.png" alt="Dishcover Logo" class="nav-icon">
+            Dishcover Pro
+        </div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#get-app" class="cta-nav">Get the App</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-up visible">
+            <h1>Your Personal Kitchen Intelligence</h1>
+            <p>Snap a photo of your fridge, and Dishcover Pro instantly generates chef-grade recipes using exactly what you have.</p>
+            <a href="#get-app" class="cta-button">Start 3-Day Free Trial</a>
+        </div>
+        <div class="hero-image fade-up visible">
+            <div class="phone-mockup placeholder-screenshot">
+                <span>[Replace with App Screenshot: Home/Scanner Tab]</span>
+            </div>
+            <div class="bg-glow"></div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <h2>Unleash Your Inner Chef</h2>
+        <div class="feature-grid">
+            <div class="feature-card fade-up">
+                <div class="emoji-box">📸</div>
+                <h3>Visual Ingredient Scanner</h3>
+                <p>Just snap up to 4 photos of your pantry. Our AI recognizes your ingredients instantly so you don't have to type them out.</p>
+            </div>
+            <div class="feature-card fade-up" style="transition-delay: 100ms;">
+                <div class="emoji-box">🍳</div>
+                <h3>Tailored to Your Mood</h3>
+                <p>Select breakfast, lunch, or dinner, and set your desired difficulty—from quick 15-minute meals to culinary masterpieces.</p>
+            </div>
+            <div class="feature-card fade-up" style="transition-delay: 200ms;">
+                <div class="emoji-box">✨</div>
+                <h3>Unlimited Pro Recipes</h3>
+                <p>Get 3 personalized recipes in seconds. No grocery run needed. Save your favorites to your Recipe Box.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="showcase">
+        <div class="showcase-content">
+            <div class="text-block">
+                <h2>1. Snap Your Fridge</h2>
+                <p>Point your camera at your ingredients. We handle the rest, automatically detecting every item you own to build a digital pantry.</p>
+            </div>
+            <div class="image-block placeholder-screenshot phone-mockup">
+                <span>[Replace with App Screenshot: Camera View]</span>
+            </div>
+        </div>
+        
+        <div class="showcase-content reverse">
+            <div class="text-block">
+                <h2>2. Choose Your Vibe</h2>
+                <p>Tell us what meal you want and how much effort you're willing to put in. Dishcover Pro adapts the suggestions to your schedule.</p>
+            </div>
+            <div class="image-block placeholder-screenshot phone-mockup">
+                <span>[Replace with App Screenshot: Preferences Selection]</span>
+            </div>
+        </div>
+
+        <div class="showcase-content">
+            <div class="text-block">
+                <h2>3. Cook & Enjoy</h2>
+                <p>Follow simple, step-by-step instructions perfectly customized for the ingredients you actually have laying around.</p>
+            </div>
+            <div class="image-block placeholder-screenshot phone-mockup">
+                <span>[Replace with App Screenshot: Recipe Results]</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="get-app" class="cta-section fade-up">
+        <h2>Ready to Dishcover?</h2>
+        <p>Join thousands of home cooks minimizing food waste and leveling up their meals.</p>
+        <a href="#" class="cta-button large">Download on the App Store</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dishcover Pro. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Use</a>
+            <a href="support.html">Support</a>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Observe elements
+        document.querySelectorAll('.fade-up, .showcase-content').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
